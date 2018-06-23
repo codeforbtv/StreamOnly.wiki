@@ -10,7 +10,7 @@ All messages will be translatable using the standard Omeka translation technique
 
 Any folders used to store protected .mp3 files must be created by a server administrator with super user privileges, and must have user permissions of 777. One directory must be specified prior to installation, and configured as the default during installation. The directory 'so_files' in the root directory is recommended.
 
-
+***
 * Requirements
 * [Installation](https://github.com/codeforbtv/StreamOnly/wiki/User-documentation---Installation)
 * [Data entry](https://github.com/codeforbtv/StreamOnly/wiki/User-documentation---Data-entry)
