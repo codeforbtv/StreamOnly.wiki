@@ -1,20 +1,13 @@
 # Omeka Player StreamOnly Plugin
 # User Documentation
 
+The StreamOnly Plugin allows the user to upload .mp3 files and make them available to the public while protecting them against the most common methods for downloading them. It does this by storing the files in a folder that is not under the root document folder for HTML requests. The files are instead accessed by executing a PHP script when the user clicks on the audio controls to play the audio files.
+
 * [Requirements](https://github.com/codeforbtv/StreamOnly/wiki/User-documentation---Requirements)
 * [Installation](https://github.com/codeforbtv/StreamOnly/wiki/User-documentation---Installation)
 * [Data entry](https://github.com/codeforbtv/StreamOnly/wiki/User-documentation---Data-entry)
 * [TO DO for minimum viable product](https://github.com/codeforbtv/StreamOnly/wiki/User-documentation---TODO)
-## TO DO for minimum viable product:
-1. A message translation file has not yet been created.
-2. The StreamOnly Folder permissions might not need to be 777, could be more restrictive
-3. The licensing feature is not yet implemented
-4. The timeout feature is not yet fully implemented
-5. The user is not currently prevented from deleting the StreamOnly Item Type.
-6. The user is not currently prevented from deleting the Metadata items crucial to operation of the plugin.
-7. Item-by-item overrides are not all currently implemented.
 
-The StreamOnly Plugin allows the user to upload .mp3 files and make them available to the public while protecting them against the most common methods for downloading them. It does this by storing the files in a folder that is not under the root document folder for HTML requests. The files are instead accessed by executing a PHP script when the user clicks on the audio controls to play the audio files.
 
 ## Requirements
 This plugin should work with any theme that uses the standard Omeka plugin methods to display files on the screen. To allow for custom styling, the HTML elements generated will have the class 'stream-only'. 
