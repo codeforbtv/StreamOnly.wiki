@@ -4,7 +4,7 @@
 The StreamOnly Plugin allows the user to upload .mp3 files and make them available to the public while protecting them against the most common methods for downloading them. It does this by storing the files in a folder that is not under the root document folder for HTML requests. The files are instead accessed by executing a PHP script when the user clicks on the audio controls to play the audio files.
 
 * [Requirements](https://github.com/codeforbtv/StreamOnly/wiki/User-documentation---Requirements)
-* [Installation](https://github.com/codeforbtv/StreamOnly/wiki/User-documentation---Installation)
+* [Installation](https://github.com/codeforbtv/StreamOnly/wiki/User-documentation:-Installation)
 * [Data entry](https://github.com/codeforbtv/StreamOnly/wiki/User-documentation:-Data-entry)
 * [TO DO for minimum viable product](https://github.com/codeforbtv/StreamOnly/wiki/User-documentation---TODO)
 
