@@ -1,7 +1,10 @@
 # Omeka Player StreamOnly Plugin
 # User Documentation
 
-* 
+* [Requirements](https://github.com/codeforbtv/StreamOnly/wiki/User-documentation---Requirements)
+* [Installation](https://github.com/codeforbtv/StreamOnly/wiki/User-documentation---Installation)
+* [Data entry](https://github.com/codeforbtv/StreamOnly/wiki/User-documentation---Data-entry)
+* [TO DO for minimum viable product](https://github.com/codeforbtv/StreamOnly/wiki/User-documentation---TODO)
 ## TO DO for minimum viable product:
 1. A message translation file has not yet been created.
 2. The StreamOnly Folder permissions might not need to be 777, could be more restrictive
