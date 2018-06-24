@@ -2,7 +2,7 @@
 # User Documentation
 
 ## Installation
-The StreamOnly.zip file should be unzipped into the plugins folder. The user should then navigate to the Plugins menu and use the Install button.
+The StreamOnly.zip files should be extracted into the plugins folder. The user should then navigate to the Plugins menu and use the Install button.
 
 A new StreamOnly Item Type is created during installation. Only .mp3 files associated with Items of Item Type StreamOnly will be protected.
 
