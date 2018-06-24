@@ -6,7 +6,7 @@ The StreamOnly.zip file should be unzipped into the plugins folder. The user sho
 
 A new StreamOnly Item Type is created during installation. Only .mp3 files associated with Items of Item Type StreamOnly will be protected.
 
-**Do not use the Item Type menu to delete the StreamOnly Item Type, as you will no longer be able to access previously uploaded files associated with StreamOnly Item Types. It should only be deleted when the plugin is uninstalled.**
+**Do not use the Item Type menu to delete the StreamOnly Item Type, as you will no longer be able to access previously uploaded files associated with StreamOnly Item Types. It should only be deleted by the plugin when it is uninstalled.**
 
 During installation, the user is asked to configure three fields:
 * Folder - the default folder where the protected .mp3 files will be stored. A path may be specified. This path is relative to the root directory of the file system. The directory must have been previously created by a server administrator (see Requirements).
