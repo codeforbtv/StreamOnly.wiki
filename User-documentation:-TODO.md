@@ -9,8 +9,4 @@
 5. The user is not currently prevented from deleting the StreamOnly Item Type.
 6. The user is not currently prevented from deleting the Metadata items crucial to operation of the plugin.
 7. Item-by-item overrides are not all currently implemented.
-
-* [Requirements](https://github.com/codeforbtv/StreamOnly/wiki/User-documentation:-Requirements)
-* [Installation](https://github.com/codeforbtv/StreamOnly/wiki/User-documentation:-Installation)
-* [Data entry](https://github.com/codeforbtv/StreamOnly/wiki/User-documentation:-Data-entry)
-* TO DO for minimum viable product
+8. Front end display has not yet been debugged
