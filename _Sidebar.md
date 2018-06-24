@@ -1,4 +1,5 @@
-# User Documentation
+## User Documentation
+## Table of Contents
 
 * [Requirements](https://github.com/codeforbtv/StreamOnly/wiki/User-documentation:-Requirements)
 * [Installation](https://github.com/codeforbtv/StreamOnly/wiki/User-documentation:-Installation)
