@@ -12,6 +12,6 @@ Any folders used to store protected .mp3 files must be created by a server admin
 
 ***
 * Requirements
-* [Installation](https://github.com/codeforbtv/StreamOnly/wiki/User-documentation---Installation)
+* [Installation](https://github.com/codeforbtv/StreamOnly/wiki/User-documentation:-Installation)
 * [Data entry](https://github.com/codeforbtv/StreamOnly/wiki/User-documentation:-Data-entry)
-* [TO DO for minimum viable product](https://github.com/codeforbtv/StreamOnly/wiki/User-documentation---TODO)
+* [TO DO for minimum viable product](https://github.com/codeforbtv/StreamOnly/wiki/User-documentation:-TODO)
