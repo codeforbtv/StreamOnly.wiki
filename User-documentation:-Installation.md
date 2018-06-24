@@ -19,9 +19,3 @@ The default Metadata Items provided for the StreamOnly Item Type are the same as
 * Folder
 * License count
 * Timeout
-
-***
-* [Requirements](https://github.com/codeforbtv/StreamOnly/wiki/User-documentation---Requirements)
-* Installation
-* [Data entry](https://github.com/codeforbtv/StreamOnly/wiki/User-documentation:-Data-entry)
-* [TO DO for minimum viable product](https://github.com/codeforbtv/StreamOnly/wiki/User-documentation---TODO)
