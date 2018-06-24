@@ -1,7 +1,7 @@
 # Omeka Player StreamOnly Plugin
 # User Documentation
 
-## Installation
+## Installing the plugin
 The files and folders in StreamOnly.zip should be extracted into the plugins folder. The user should then navigate to the Plugins menu and use the Install button.
 
 A new StreamOnly Item Type is created during installation. Only .mp3 files associated with Items of Item Type StreamOnly will be protected.
@@ -19,3 +19,22 @@ The default Metadata Items provided for the StreamOnly Item Type are the same as
 * Folder
 * License count
 * Timeout
+
+## Uninstalling the plugin
+
+Navigate to the Plugin menu and click on the Uninstall button.
+
+**If an error occurs during uninstall, every attempt will be made to leave the database and file system in a usable state. The following information is provided in case it is necessary to finish uninstalling the plugin manually.**
+
+The plugin will:
+* Remove the following default options stored in the database:
+  * so_default_folder
+  * so_default_license_count
+  * so_timeout
+* For all Items of Item Type StreamOnly, it will:
+  * Move the protected files to Omeka's default upload directory
+  * Set the Item Type to "undefined" (NULL)
+* Remove the StreamOnly Item Type
+* Remove from the .htaccess file a Rewrite rule that allowed the plugin's PHP script(s) to execute:
+  * RewriteRule ^plugins/StreamOnly/scripts/.*\.php$ - [L]\n
+  * It should be the first rule to appear after the RewriteCond command
