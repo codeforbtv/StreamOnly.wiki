@@ -8,9 +8,3 @@
 * Delete an existing Item of Item Type StreamOnly. All files will be deleted, including those .mp3 files that were stored in the StreamOnly Folder, and the information about the Item will be deleted from the database.
 
 There are plans to allow bulk creation of Items of Item Type StreamOnly and uploads of .mp3 files to StreamOnly folders. The utility has not yet been coded.
-
-***
-* [Requirements](https://github.com/codeforbtv/StreamOnly/wiki/User-documentation---Requirements)
-* [Installation](https://github.com/codeforbtv/StreamOnly/wiki/User-documentation---Installation)
-* Data entry
-* [TO DO for minimum viable product](https://github.com/codeforbtv/StreamOnly/wiki/User-documentation---TODO)
