@@ -35,7 +35,7 @@ The plugin will:
 * For all Items of Item Type StreamOnly, it will:
   * Move the protected files to Omeka's default upload directory
   * Set the Item Type to "undefined" (NULL)
-* Remove the StreamOnly Item Type
+* Remove the StreamOnly Item Type and associated Item Type Elements
 * Remove from the .htaccess file a Rewrite rule that allowed the plugin's PHP script(s) to execute:
   * RewriteRule ^plugins/StreamOnly/scripts/.*\.php$ - [L]\n
   * It should be the first rule to appear after the RewriteCond command
