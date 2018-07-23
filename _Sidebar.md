@@ -10,7 +10,7 @@
 
 ## Developer Documentation
 ## Table of Contents
-* Introduction
+* [Introduction](https://github.com/codeforbtv/StreamOnly/wiki/Developer-Documentation:-Introduction)
 * .htaccess file
 * Invoking the script
 * Executing the script
