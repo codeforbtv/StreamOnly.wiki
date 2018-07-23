@@ -10,6 +10,8 @@
 
 ## Developer Documentation
 ## Table of Contents
+* Introduction
 * .htaccess file
-* invoking the script
-* executing the script
+* Invoking the script
+* Executing the script
+* Test environment for script
