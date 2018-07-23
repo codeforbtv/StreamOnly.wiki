@@ -1,6 +1,4 @@
 ## User Documentation
-## Table of Contents
-
 * [Introduction](https://github.com/codeforbtv/StreamOnly/wiki/User-documentation:-Introduction)
 * [Requirements](https://github.com/codeforbtv/StreamOnly/wiki/User-documentation:-Requirements)
 * [Installation](https://github.com/codeforbtv/StreamOnly/wiki/User-documentation:-Installation)
@@ -9,7 +7,6 @@
 * [TO DO for minimum viable product](https://github.com/codeforbtv/StreamOnly/wiki/User-documentation:-TODO)
 
 ## Developer Documentation
-## Table of Contents
 * [Introduction](https://github.com/codeforbtv/StreamOnly/wiki/Developer-Documentation:-Introduction)
 * .htaccess file
 * Invoking the script
