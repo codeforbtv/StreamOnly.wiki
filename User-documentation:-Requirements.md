@@ -3,8 +3,10 @@
 
 ## Requirements
 This plugin should work with any theme that uses the standard Omeka plugin methods to display files on the screen. To allow for custom styling, the HTML elements generated have the class 'stream-only'. 
-* `<audio class="stream-only">...</audio>` for audio controls
-* `<span class="stream-only">Message</span>` for messages
+* `<audio class="so-audio">...</audio>` for audio controls
+* `<span class="so-noaudio">...</span>` for the message displayed when HTML5 audio is not supported
+* `<span class="so-msg">Message</span>` for messages displayed when the audio is not available due to licensing
+restrictions
 
 All messages are translatable using the standard Omeka translation techniques. For your convenience, a message translation file is provided.
 
