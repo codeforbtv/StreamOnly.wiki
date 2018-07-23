@@ -1,5 +1,5 @@
 # Omeka Player StreamOnly Plugin
 
 * [User documentation](https://github.com/codeforbtv/StreamOnly/wiki/User-documentation:-Introduction)
-* Developer documentation
+* [Developer documentation](https://github.com/codeforbtv/StreamOnly/wiki/Developer-Documentation:-Introduction)
 * Downloads
