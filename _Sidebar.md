@@ -13,3 +13,4 @@
 * [Invoking the script](https://github.com/codeforbtv/StreamOnly/wiki/Developer-Documentation:-Invoking-the-script)
 * Executing the script
 * Test environment for script
+* [Credits](https://github.com/codeforbtv/StreamOnly/wiki/Developer-Documentation:-Credits)
