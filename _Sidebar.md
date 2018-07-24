@@ -9,6 +9,6 @@
 ## Developer Documentation
 * [Introduction](https://github.com/codeforbtv/StreamOnly/wiki/Developer-Documentation:-Introduction)
 * [.htaccess file](https://github.com/codeforbtv/StreamOnly/wiki/Developer-documentation:-.htaccess-file)
-* Invoking the script
+* [Invoking the script](https://github.com/codeforbtv/StreamOnly/wiki/Developer-Documentation:-Invoking-the-script)
 * Executing the script
 * Test environment for script
