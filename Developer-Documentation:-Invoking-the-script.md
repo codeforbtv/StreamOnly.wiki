@@ -40,7 +40,9 @@ To prepare for an audio file to be downloaded, soDisplayFile():
 
 NOTE: The so-noaudio message is translated. The class 'so-noaudio' can be used to style the message.
 
-NOTE: In the data-expires='t' attribute, t is the time when the user's access to the file will expire. This will allow JavaScript routines to remove the audio controls from the page, and allow other users access to the file. In the data-sofile='id' attribute, 'id' is the id for the file's record in the Files table. This will allow a future enhancement where the server is signaled that the user is releasing the file for use by other users.
+NOTE: In the data-expires='t' attribute, t is the time when the user's access to the file will expire. This value allows JavaScript routines to know when to remove the audio controls from the page, so that other users may have access to the file. It will also allow a future enhancement where the server is signaled that the user is releasing the file so others can stream it. 
+
+NOTE: In the data-sofile='id' attribute, 'id' is the id for the file's record in the Files table. This will allow a future enhancement where the server is signaled that the user is releasing the file so others can stream it.
 
 NOTE: The attribute controlsList="nodownload" directs the browser to prevent the user from downloading the file. [controlsList](https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement/controlsList) is not implemented in all browsers, and is still considered experimental.
 
