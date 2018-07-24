@@ -6,4 +6,4 @@ Omeka is an open-source Content Management System developed by the [Roy Rosenzwe
 
 The StreamOnly plugin was developed under the auspices of [Code for BTV](http://www.codeforbtv.org/), to facilitate the development of the [Vermont Music Archive](https://omeka.bigheavyworld.com/). If you have benefited from using this plugin and would like to help Code for BTV continue creating projects that benefit communities, [you may do so here](https://www.bigheavyworld.com/support-bhw/).
 
-NOTE: For tax purposes, Code for BTV is a program run by [Big Heavy World](https://www.bigheavyworld.com/), a non-profit organization registered with the IRS and the VT Secretary of State. When you make your donation, please mention that you would like it to be used to support Code4BTV.
+NOTE: For tax purposes, Code for BTV is a program run by [Big Heavy World](https://www.bigheavyworld.com/), a non-profit organization registered with the IRS and the VT Secretary of State. When you make your donation, please mention that you would like it to be used to support Code for BTV.
