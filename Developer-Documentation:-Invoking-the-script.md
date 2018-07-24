@@ -30,7 +30,7 @@ To prepare for an audio file to be downloaded, soDisplayFile():
 4. creates the URL to store in the audio tag as the src property by appending the name of the playlist to the absolute URL of the script
 5. returns the HTML to be used by the theme to display the controls for the audio file:
 
-`<audio class="so-audio" data-sofile='id' data-soexpires-'t' $props-generated-html>`
+`<audio class="so-audio" data-sofile='id' data-soexpires-'t' controlsList="nodownload" $props-generated-html>`
 
   `<source src='http://example.com/plugins/StreamOnly/scripts/play.php/random ID.m3u/'>`
 
@@ -41,6 +41,8 @@ To prepare for an audio file to be downloaded, soDisplayFile():
 NOTE: The so-noaudio message is translated. The class 'so-noaudio' can be used to style the message.
 
 NOTE: In the data-expires='t' attribute, t is the time when the user's access to the file will expire. This will allow JavaScript routines to remove the audio controls from the page, and allow other users access to the file. In the data-sofile='id' attribute, 'id' is the id for the file's record in the Files table. This will allow a future enhancement where the server is signaled that the user is releasing the file for use by other users.
+
+NOTE: The attribute controlsList="nodownload" directs the browser to prevent the user from downloading the file. [controlsList](https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement/controlsList) is not implemented in all browsers, and is still considered experimental.
 
 NOTE: Since the URL of the page in which the script is to be invoked is not easily determined, the src attribute will contain an absolute URL.
 
