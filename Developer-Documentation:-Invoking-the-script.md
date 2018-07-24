@@ -15,7 +15,7 @@ If soDisplayFile() is invoked:
 4. A file which has as many current users as the license allows causes it to return the HTML for an "in use" message. 
 5. A file which is available causes it to set up the environment for the file to be downloaded to the browser.
 
-NOTE: The message is translated and embedded in a `<span></span>` which contains properties that allow JavaScript routines to update the message.
+NOTE: The "in use" message is translated and embedded in a `<span></span>` which contains properties that allow JavaScript routines to update the message.
 
 To prepare for an audio file to be downloaded, soDisplayFile():
 1. creates a random ID
