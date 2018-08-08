@@ -1,0 +1,30 @@
+This page describes the order in which Omeka calls the hooks in 5 general scenarios where StreamOnly must/may need to move files from one directory to another. Most of the StreamOnly Plugin is invoked when there is an update to a database table.
+
+The plugin is inherently event-driven, and not all information about the context is provided by Omeka to the StreamOnly hook. The StreamOnly object stores contextual information in a protected variable $this->_soState, a keyed array.
+
+Also, except during installation, each instantiation of the plugin object initializes $this->_soState with information created during installation, to help with optimization.
+
+### **Definitions/Abbreviations:**
+* **protected file** – a file of mimetype “audio/mpeg” that is associated with a record of Item Type StreamOnly
+* **OmekaDir** – default Omeka upload directory files/original/
+* **SOMRecord** – the record in the StreamOnlyModel table that corresponds to the current Item, and which contains the directory where the protected files are stored for this item
+* **SODOption** – the record in the Option table for the default Stream Only Directory
+* **SODElemText** – a record in the Element Text table which contains the directory where protected files associated with this Item are to be stored. If the record does not exist, the files are stored in the default Stream Only Directory 
+* **operation** – a field in the protected array “$_soState”. The value is set to “unknown” when a new instance of StreamOnlyPlugin class is created, and is updated by hookBeforeSaveItem() and hookBeforeDeleteItem(), so that other hooks can act appropriately for the context in which they are operating. Possible values are:
+  * **“unknown”** - hookBeforeSaveItem() has not yet been called, and the scenario is ambiguous
+  * **“insert”** - Creating a new StreamOnly Item
+  * **“delete”** - Deleting an existing StreamOnly Item
+  * **“update”** - StreamOnly Item being updated, with no change to Item Type
+  * **“+StreamOnly”** - Item is being changed to StreamOnly Item Type
+  * **“-StreamOnly”** - Item of Item Type StreamOnly is being changed to some other Item Type
+* **filelist** – a list of files that have been added to an existing Item. Omeka calls hookBeforeSaveFile() and hookAfterSaveFile() for these operations before hookBeforeSaveItem(), and the scenario is ambiguous. The Item the files are associated with may or may not be of ItemType StreamOnly, and the files may or may not be protected. The other hooks will move the files as appropriate, or leave them in OmekaDir.
+* **(true), (false), (true/false)** – the value of the parameter $args[‘insert’], if available. In some scenarios, the value never varies (true)/(false); in others it can take on either value (true/false)
+
+NOTE: by convention, all Omeka hook methods have the prefix “hook”. To save space, that prefix has been omitted when referring to the hooks by name.
+
+NOTE: All hooks have a block of code at the start that returns to the caller if the Item is not currently, or not going to be, an Item of StreamOnly Type.
+
+**NOTE: If the order in which hooks are called changes in future updates of Omeka, StreamOnly will not work as specified.**
+
+
+
