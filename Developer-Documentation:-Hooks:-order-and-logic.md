@@ -33,7 +33,10 @@ NOTE: All hooks have a block of code at the start that returns to the caller if 
 ***
 
 ### Scenario: Create StreamOnly Item
-Conditions: ItemType == StreamOnly, SOMRecord does not exist, parameter `$args['insert'] == true` for SaveItem hooks
+Conditions:
++ ItemType == StreamOnly
++ SOMRecord does not exist
++ parameter `$args['insert'] == true` for SaveItem hooks
 
 * __construct – set operation to ‘unknown’
 * BeforeSaveItem (true) – set operation to ‘insert’
