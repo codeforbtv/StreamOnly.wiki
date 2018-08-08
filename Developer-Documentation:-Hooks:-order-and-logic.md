@@ -2,7 +2,7 @@
 # Developer Documentation
 ## Hooks: order and logic
 
-This page describes the order in which Omeka calls the hooks in 5 general scenarios where StreamOnly must/may need to move files from one directory to another. Most of the StreamOnly Plugin is invoked when there is an update to a database table.
+This page describes the order in which Omeka calls the hooks in the 5 scenarios where StreamOnly must/may need to move files from one directory to another. Most of the StreamOnly Plugin code is invoked when there is an update to a database table.
 
 The plugin is inherently event-driven, and not all information about the context is provided by Omeka to the StreamOnly hook. The StreamOnly object stores contextual information in a protected variable $this->_soState, a keyed array.
 
