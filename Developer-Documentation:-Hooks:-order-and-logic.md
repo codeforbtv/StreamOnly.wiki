@@ -33,7 +33,7 @@ NOTE: All hooks have a block of code at the start that returns to the caller if 
 ***
 
 ### Scenario: Create StreamOnly Item
-Conditions: ItemType == StreamOnly, SOMRecord does not exist, parameter `$args['insert'] == true` for Item hooks
+Conditions: ItemType == StreamOnly, SOMRecord does not exist, parameter `$args['insert'] == true` for SaveItem hooks
 
 * __construct – set operation to ‘unknown’
 * BeforeSaveItem (true) – set operation to ‘insert’
@@ -48,7 +48,7 @@ Conditions: ItemType == StreamOnly, SOMRecord does not exist, parameter `$args['
 ***
 
 ### Scenario: Delete StreamOnly Item
-Conditions: ItemType == StreamOnly, Item Delete hooks called
+Conditions: ItemType == StreamOnly, DeleteItem hooks called
 
 * __construct – set operation to ‘unknown’
 * BeforeDeleteItem – set operation to ‘delete’
@@ -60,7 +60,7 @@ Conditions: ItemType == StreamOnly, Item Delete hooks called
 
 ***
 ### Scenario: Update existing StreamOnly Item, with no change to ItemType
-Conditions: ItemType == StreamOnly, the SOMRecord exists, parameter `$args['insert'] == false` for Item hooks
+Conditions: ItemType == StreamOnly, the SOMRecord exists, parameter `$args['insert'] == false` for SaveItem hooks
 
 * __construct – set operation to ‘unknown’
 * BeforeSaveFile (true)
@@ -80,7 +80,7 @@ Conditions: ItemType == StreamOnly, the SOMRecord exists, parameter `$args['inse
 
 ***
 ### Change the ItemType of an existing Item from another ItemType to StreamOnly
-Conditions: ItemType == StreamOnly, SOMRecord does not exist, parameter `$args['insert'] == false` for Item hooks
+Conditions: ItemType == StreamOnly, SOMRecord does not exist, parameter `$args['insert'] == false` for SaveItem hooks
 
 * __construct – set operation to ‘unknown’
 * BeforeSaveFile (true)
@@ -99,7 +99,7 @@ Conditions: ItemType == StreamOnly, SOMRecord does not exist, parameter `$args['
 * AfterSaveItem (false) –  create SOMRecord based on SODElemText/SODOption
 ***
 ### Change the ItemType of an existing Item from StreamOnly to another ItemType
-Conditions: ItemType != StreamOnly, SOMRecord exists, parameter `$args['insert'] == false` for Item hooks
+Conditions: ItemType != StreamOnly, SOMRecord exists, parameter `$args['insert'] == false` for SaveItem hooks
 
 * __construct – set operation to ‘unknown’
 * BeforeSaveFile (true)
