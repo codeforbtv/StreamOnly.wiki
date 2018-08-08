@@ -48,7 +48,7 @@ Conditions: ItemType == StreamOnly, SOMRecord does not exist, parameter `$args['
 ***
 
 ### Scenario: Delete StreamOnly Item
-Conditions: ItemType == StreamOnly, Delete hooks called
+Conditions: ItemType == StreamOnly, Item Delete hooks called
 
 * __construct – set operation to ‘unknown’
 * BeforeDeleteItem – set operation to ‘delete’
