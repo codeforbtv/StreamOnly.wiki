@@ -30,5 +30,52 @@ NOTE: All hooks have a block of code at the start that returns to the caller if 
 
 **NOTE: If the order in which hooks are called changes in future updates of Omeka, StreamOnly will not work as specified.**
 
+***
 
+### Scenario: Create StreamOnly Item
+Conditions: ItemType == StreamOnly, SOMRecord does not exist, parameter `$args['insert'] == true` for Item hooks
 
+* __construct – set operation to ‘unknown’
+* BeforeSaveItem (true) – set operation to ‘insert’
+* BeforeSaveFile (true)
+* BeforeSaveFile (false)
+* AfterSaveFile (false)
+* AfterSaveFile (true) – move protected file from OmekaDir to SODOption
+* BeforeSaveElementText (true)
+* AfterSaveElementText (true) – if SODElemText != SODOption move protected files from SODOption to SODElemText
+* AfterSaveItem (true) –  create SOMRecord based on SODElemText/SODOption
+
+***
+
+### Scenario: Delete StreamOnly Item
+Conditions: ItemType == StreamOnly, Delete hooks called
+
+* __construct – set operation to ‘unknown’
+* BeforeDeleteItem – set operation to ‘delete’
+* BeforeDeleteFile – move protected file from SOMRecord to OmekaDir
+* AfterDeleteFile
+* BeforeDeleteElementText
+* AfterDeleteElementText
+* AfterDeleteItem – delete SOMRecord
+
+***
+### Scenario: Update existing StreamOnly Item, with no change to ItemType
+Conditions: ItemType == StreamOnly, the SOMRecord exists, , parameter `$args['insert'] == false` for Item hooks
+
+* __construct – set operation to ‘unknown’
+* BeforeSaveFile (true)
+* BeforeSaveFile (false)
+* AfterSaveFile (false)
+* AfterSaveFile (true) – add file to $this->_soState[‘filelist’]
+* BeforeSaveItem (false) – set operation to ‘update’ and move protected files in filelist from OmekaDir to SOMRecord
+* BeforeSaveFile (false)
+* AfterSaveFile (false)
+* BeforeDeleteFile – move file from SOMRecord to OmekaDir
+* AfterDeleteFile
+* BeforeSaveElementText (true/false)
+* AfterSaveElementText (true/false) – if (SOMRecord != SODElemText) move files from SOMRecord to SODElemText and    update SOMRecord
+* BeforeDeleteElementText
+* AfterDeleteElementText – if (SOMRecord != SOOption) move protected files from SOMRecord to SOOption and update SOMRecord to SOOption
+* AfterSaveItem (false)
+
+***
