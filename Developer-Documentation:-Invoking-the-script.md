@@ -2,11 +2,11 @@
 # Developer Documentation
 ## Invoking the script
 
-Omeka allows plugins to specify callback routines to output the HTML needed to display the file on a page on the front end. The StreamOnly plugin does so by calling the global theming function [add_file_display_callback()](http://omeka.readthedocs.io/en/latest/Reference/libraries/globals/add_file_display_callback.html) in __construct(), when the StreamOnlyPlugin object is created (once each time a front-end page is displayed, and once each time a back-end form is processed). It calls [Omeka_View_Helper_FileMarkup::addMimeTypes](http://omeka.readthedocs.io/en/latest/Reference/views/helpers/FileMarkup.html), which registers the function for the mimetype audio/mpeg. The StreamOnly plugin's callback is soDisplayFile().
+Omeka allows plugins to specify callback routines to output the HTML needed to display the file on a page on the front end. The StreamOnly plugin does so by calling the global theming function [add_file_display_callback()](http://omeka.readthedocs.io/en/latest/Reference/libraries/globals/add_file_display_callback.html) in __construct(), when the StreamOnlyPlugin object is created (once each time a front-end page is displayed, and once each time a back-end form is processed). add_file_display_callback() calls [Omeka_View_Helper_FileMarkup::addMimeTypes](http://omeka.readthedocs.io/en/latest/Reference/views/helpers/FileMarkup.html#Omeka_View_Helper_FileMarkup::addMimeTypes), which registers the function for the mimetype audio/mpeg. The StreamOnly plugin's callback is soDisplayFile().
 
 NOTE: Omeka determines which callback to invoke based on the mimetype and the file extension. Because it checks for the mimetype first, a callback which is registered for a specific file extension will not be invoked unless the mimetype is unknown. This is why StreamOnly currently protects all audio/mpeg files associated with Items of ItemType StreamOnly. It is possible to change this behavior to limit it to .mp3 files only, as was specified in the original design, but the plugin appears to be more useful with this broader application. (In fact, it may be useful to greatly expand the types of files that can be protected from being downloaded by the visitor.)
 
-The Omeka global theming function which provides the HTML for displaying files is [file_markup()](http://omeka.readthedocs.io/en/latest/Reference/libraries/globals/file_markup.html). The $props parameter specifies the attributes of the HTML element to be created. This function calls the fileMarkup() function, passing along $props. fileMarkup() calls the Omeka_View_Helper_FileMarkup::?? method, which invokes the appropriate callback routine, again passing along $props. In the case of mpeg/audio files, it invokes soDisplayFile().
+The Omeka global theming function which provides the HTML for displaying files is [file_markup()](http://omeka.readthedocs.io/en/latest/Reference/libraries/globals/file_markup.html). The $props parameter specifies the attributes of the HTML element to be created. This function calls the [fileMarkup()](http://omeka.readthedocs.io/en/latest/Reference/views/helpers/FileMarkup.html#Omeka_View_Helper_FileMarkup::fileMarkup) function, passing along $props. fileMarkup() calls the [Omeka_View_Helper_FileMarkup::fileMarkup](http://omeka.readthedocs.io/en/latest/Reference/views/helpers/FileMarkup.html#Omeka_View_Helper_FileMarkup::fileMarkup) method, which invokes the appropriate callback routine, again passing along $props. In the case of mpeg/audio files, it invokes soDisplayFile().
 
 NOTE: As long as the theme calls file_markup() to get the HTML for accessing audio/mpeg files, the audio files will play properly. If it circumvents that process and attempts to display the `<audio>` tag directly, visitors will not be able to play protected files.
 
@@ -32,7 +32,7 @@ To prepare for an audio file to be downloaded, soDisplayFile():
 4. creates the URL to store in the audio tag as the src property by appending the name of the playlist to the absolute URL of the script
 5. returns the HTML to be used by the theme to display the controls for the audio file:
 
-`<audio class="so-audio" data-sofile='id' data-soexpires-'t' controlsList="nodownload" $props-generated-html>`
+`<audio class="so-audio" data-sofile='id' data-soexpires='t' controlsList="nodownload" $props-generated-html>`
 
   `<source src='http://example.com/plugins/StreamOnly/scripts/play.php/random ID.m3u/'>`
 
