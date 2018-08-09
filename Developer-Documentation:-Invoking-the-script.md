@@ -2,11 +2,12 @@
 # Developer Documentation
 ## Invoking the script
 
-Omeka allows plugins to specify callback routines to output the HTML needed to display the file on a page on the front end. The StreamOnly plugin can do so by calling the global theming function add_file_display_callback() when the StreamOnlyPlugin object is created (once each time a page is displayed). It registers the function soDisplayFile() for the mimetype audio/mpeg.
+Omeka allows plugins to specify callback routines to output the HTML needed to display the file on a page on the front end. The StreamOnly plugin can do so by calling the global theming function [add_file_display_callback()](http://omeka.readthedocs.io/en/latest/Reference/libraries/globals/add_file_display_callback.html) when the StreamOnlyPlugin object is created (once each time a front-end page is displayed). It calls [Omeka_View_Helper_FileMarkup::addMimeTypes](http://omeka.readthedocs.io/en/latest/Reference/views/helpers/FileMarkup.html) , which 
+ It registers the function soDisplayFile() for the mimetype audio/mpeg.
 
 NOTE: Omeka determines which callback to invoke based on the mimetype and the file extension. Because it checks for the mimetype first, a callback which is registered for a specific file extension will not be invoked unless the mimetype is unknown. This is why StreamOnly currently assumes all audio/mpeg files associated with Items of ItemType StreamOnly are protected. It is possible to change this behavior to limit it to .mp3 files only, as was specified in the original design, but the plugin appears to be more useful with this broader application. (In fact, it may be useful to greatly expand the types of files that can be protected from being downloaded by the user.)
 
-Omeka provides global theming functions. The function which themes call to get the HTML for displaying files is file_markup(). The $props parameter specifies the attributes of the HTML element to be created. This function calls the fileMarkup() function, passing along $props. fileMarkup() calls the ??::?? method, which invokes the appropriate callback routine, again passing along $props. In the case of mpeg/audio files, it invokes soDisplayFile().
+Omeka provides global theming functions. The function which themes call to get the HTML for displaying files is [file_markup()](http://omeka.readthedocs.io/en/latest/Reference/libraries/globals/file_markup.html). The $props parameter specifies the attributes of the HTML element to be created. This function calls the fileMarkup() function, passing along $props. fileMarkup() calls the Omeka_View_Helper_FileMarkup::?? method, which invokes the appropriate callback routine, again passing along $props. In the case of mpeg/audio files, it invokes soDisplayFile().
 
 NOTE: The fileMarkup() function will, if requested by the caller of the file_markup() function, embed the HTML returned by soDisplayFile() in `<div>` tags.
 
