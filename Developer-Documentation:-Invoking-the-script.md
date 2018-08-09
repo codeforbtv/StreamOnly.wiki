@@ -50,6 +50,4 @@ NOTE: The attribute controlsList="nodownload" directs the browser to prevent the
 
 NOTE: Since the URL of the page in which the script is to be invoked is not easily determined, the src attribute will contain an absolute URL.
 
-NOTE: TODO Should the `<source>` element contain a mimetype attribute?
-
 NOTE: The files/m3u/ directory is protected from direct access by a user. TODO - explain how
