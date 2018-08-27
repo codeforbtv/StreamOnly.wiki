@@ -2,6 +2,7 @@
 * [Introduction](https://github.com/codeforbtv/StreamOnly/wiki/User-documentation:-Introduction)
 * [Requirements](https://github.com/codeforbtv/StreamOnly/wiki/User-documentation:-Requirements)
 * [Installation](https://github.com/codeforbtv/StreamOnly/wiki/User-documentation:-Installation)
+* [Configuration](https://github.com/codeforbtv/StreamOnly/wiki/User-documentation:-Configuration)
 * [Data entry](https://github.com/codeforbtv/StreamOnly/wiki/User-documentation:-Data-entry)
 * [Front end display](https://github.com/codeforbtv/StreamOnly/wiki/User-documentation:-Front-end-display)
 * [Credits](https://github.com/codeforbtv/StreamOnly/wiki/User-Documentation:-Credits)
