@@ -14,5 +14,4 @@
 * [Invoking the script](https://github.com/codeforbtv/StreamOnly/wiki/Developer-Documentation:-Invoking-the-script)
 * [Executing the script](https://github.com/codeforbtv/StreamOnly/wiki/Developer-Documentation:-Executing-the-script)
 * [.htaccess file](https://github.com/codeforbtv/StreamOnly/wiki/Developer-documentation:-.htaccess-file)
-* Test environment for script
 * [Credits](https://github.com/codeforbtv/StreamOnly/wiki/Developer-Documentation:-Credits)
