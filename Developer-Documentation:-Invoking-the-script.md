@@ -29,7 +29,7 @@ To prepare for an audio file to be downloaded, soDisplayFile():
 1. creates a random ID
 2. appends the extension .m3u to the ID to create a file in the files/m3u/ directory
 3. writes into the file the location of the audio file to be played (fully-specified path, filename, and extension), and the id of the file's record in the Files table
-4. creates the URL to store in the audio tag as the src property by appending the name of the playlist to the absolute URL of the script
+4. creates the URL to store in the audio tag as the src property by appending the filename of the playlist to the absolute URL of the script
 5. returns the HTML to be used by the theme to display the controls for the audio file:
 
 `<audio class="so-audio" data-sofile='id' data-soexpires='t' controlsList="nodownload" $props-generated-html>`
@@ -42,12 +42,12 @@ To prepare for an audio file to be downloaded, soDisplayFile():
 
 NOTE: The so-noaudio message is translated. The class 'so-noaudio' can be used to style the message.
 
-NOTE: In the data-expires='t' attribute, t is the time when the user's access to the file will expire. This value allows JavaScript routines to know when to remove the audio controls from the page, so that other users may have access to the file. It will also allow a future enhancement where the server is signaled that the user is releasing the file so others can stream it. 
+NOTE: In the `data-expires='t'` attribute, t is the time when the user's access to the file will expire. This value allows JavaScript routines to know when to remove the audio controls from the page, so that other users may have access to the file. It will also allow a future enhancement where the server is signaled that the user is releasing the file so others can stream it. 
 
-NOTE: In the data-sofile='id' attribute, 'id' is the id for the file's record in the Files table. This will allow a future enhancement where the server is signaled that the user is releasing the file so others can stream it.
+NOTE: In the `data-sofile='id'` attribute, 'id' is the id for the file's record in the Files table. This will allow a future enhancement where the server is signaled that the user is releasing the file so others can stream it.
 
-NOTE: The attribute controlsList="nodownload" directs the browser to prevent the user from downloading the file. [controlsList](https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement/controlsList) is not implemented in all browsers, and is still considered experimental.
+NOTE: The attribute `controlsList="nodownload"` directs the browser to prevent the user from downloading the file. [controlsList](https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement/controlsList) is not implemented in all browsers, and is still considered experimental.
 
-NOTE: Since the URL of the page in which the script is to be invoked is not easily determined, the src attribute will contain an absolute URL.
+NOTE: Since the URL of the page in which the script is to be invoked can vary, the `src` attribute will contain an absolute URL. Thus, the user will know the URL of the script and name of the token for downloading a file. The StreamOnly/scripts/ directory has an .htaccess file which protects its contents from indexing or downloading by a user. The token is single-use; it is deleted by the script when it delivers the protected audio file to the browser.
 
-NOTE: The files/m3u/ directory is protected from direct access by a user. TODO - explain how
+NOTE: The files/m3u/ directory has an .htaccess file which protects its contents from indexing or downloading by a user.
