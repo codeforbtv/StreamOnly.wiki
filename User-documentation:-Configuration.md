@@ -20,7 +20,7 @@ Here you may set the default folder where protected audio files will be stored. 
 * The path to the folder should **not** be preceded by a forward slash "/".
 * On a shared hosting account, the directories that contain the account's file space must also be specified. Thus a typical entry might look like this: `home/account/so_files`.
 * When the site is hosted on a LAMP server, a typical entry might look like this: `so_files`.
-* The folder must have permissions of `0777`.
+* The folder must give the 'user' running the Omeka scripts create/read/write permissions. On a shared hosting plan, the scripts have run successfully when permissions were set to `0700'. On a LAMP server, the scripts have run successfully when permissions were set to `0777`.
 
 ### Timeout: Timeout
 Here you may set the number of seconds that a file is reserved for use by a single site visitor. Setting a lower value may be helpful if your site gets a lot of activity.
